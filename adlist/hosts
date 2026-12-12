@@ -59,14 +59,14 @@
 0.0.0.0 hbbtv.rtve.es
 # RTVE web assets loaded by the HbbTV app. Uncomment to block them too,
 # but rtve.es and RTVE Play will break on every device on the LAN.
-#0.0.0.0 www.rtve.es
-#0.0.0.0 css.rtve.es
-#0.0.0.0 css2.rtve.es
-#0.0.0.0 img.rtve.es
-#0.0.0.0 img2.rtve.es
-#0.0.0.0 js.rtve.es
-#0.0.0.0 js2.rtve.es
-#0.0.0.0 img.irtve.es
+0.0.0.0 www.rtve.es
+0.0.0.0 css.rtve.es
+0.0.0.0 css2.rtve.es
+0.0.0.0 img.rtve.es
+0.0.0.0 img2.rtve.es
+0.0.0.0 js.rtve.es
+0.0.0.0 js2.rtve.es
+0.0.0.0 img.irtve.es
  
 # Atresmedia HbbTV and ad insertion
 0.0.0.0 hbbtv.atresmedia.com
