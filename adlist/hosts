@@ -20,6 +20,8 @@
 # LG content store / SDP (may break LG apps and updates)
 0.0.0.0 es.nextlgsdp.com
 0.0.0.0 ES.nextlgsdp.com
+0.0.0.0 es.ibs.nextlgsdp.com
+0.0.0.0 ES.ibs.nextlgsdp.com
 0.0.0.0 es.rdx2.nextlgsdp.com
  
 # Netflix logging (also queried directly to 8.8.8.8, bypassing local DNS)
