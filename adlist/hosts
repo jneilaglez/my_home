@@ -1,0 +1,18 @@
+# adlist - domains queried 
+# Format: hosts file, for /ip dns adlist
+# Excluded: reverse lookup 1.20.168.192.in-addr.arpa (local PTR)
+ 
+# LG webOS telemetry
+0.0.0.0 eic.tv.wiselg.com
+ 
+# Netflix logging (also queried directly to 8.8.8.8, bypassing local DNS)
+0.0.0.0 nrdp.logs.netflix.com
+ 
+# CloudFront host used by the TV
+0.0.0.0 dbrnkm8skm2km.cloudfront.net
+ 
+# Philips Hue bridge discovery
+0.0.0.0 discovery.meethue.com
+ 
+# Youbora / NPAW video analytics
+0.0.0.0 infinity-c38.youboranqs01.com
