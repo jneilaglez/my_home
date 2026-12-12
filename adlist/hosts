@@ -4,6 +4,16 @@
  
 # LG webOS telemetry
 0.0.0.0 eic.tv.wiselg.com
+0.0.0.0 eic-gfts.tv.wiselg.com
+0.0.0.0 eic.cdpsvc.lgtvcommon.com
+0.0.0.0 eic.cdplauncher.lgtvcommon.com
+ 
+# LG ads
+0.0.0.0 es.ad.lgsmartad.com
+ 
+# LG content store / SDP (may break LG apps and updates)
+0.0.0.0 es.nextlgsdp.com
+0.0.0.0 es.rdx2.nextlgsdp.com
  
 # Netflix logging (also queried directly to 8.8.8.8, bypassing local DNS)
 0.0.0.0 nrdp.logs.netflix.com
@@ -16,3 +26,32 @@
  
 # Youbora / NPAW video analytics
 0.0.0.0 infinity-c38.youboranqs01.com
+ 
+# Atresmedia HbbTV and ad insertion
+0.0.0.0 hbbtv.atresmedia.com
+0.0.0.0 statics.atresmedia.com
+0.0.0.0 freewheel-manifest.atresmedia.com
+ 
+# LovesTV HbbTV
+0.0.0.0 hbbtv.lovestv.es
+0.0.0.0 hbbtvab.lovestv.es
+ 
+# Konograma audience measurement (HbbTV)
+0.0.0.0 marker.konograma.com
+0.0.0.0 marker2.konograma.com
+0.0.0.0 cdnk.konograma.com
+0.0.0.0 cdntrans.konograma.com
+ 
+# Didomi consent management (privacy-center.org)
+0.0.0.0 sdk.privacy-center.org
+ 
+# Stingray music service
+0.0.0.0 lotus.stingray.com
+ 
+# Akamai time service
+0.0.0.0 time.akamai.com
+ 
+# Google shared resources (blocking affects every device on the LAN)
+0.0.0.0 fonts.googleapis.com
+0.0.0.0 fonts.gstatic.com
+0.0.0.0 ajax.googleapis.com
