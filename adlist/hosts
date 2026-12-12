@@ -4,15 +4,22 @@
  
 # LG webOS telemetry
 0.0.0.0 eic.tv.wiselg.com
+0.0.0.0 EIC.tv.wiselg.com
 0.0.0.0 eic-gfts.tv.wiselg.com
 0.0.0.0 eic.cdpsvc.lgtvcommon.com
 0.0.0.0 eic.cdplauncher.lgtvcommon.com
+0.0.0.0 eic.lgchhomeapp.lgtvcommon.com
+0.0.0.0 ngfts.tv.wiselg.com
+0.0.0.0 ngfts.lge.com
+0.0.0.0 eic-ngfts.lge.com
  
 # LG ads
 0.0.0.0 es.ad.lgsmartad.com
+0.0.0.0 eic.ads.lgtvcommon.com
  
 # LG content store / SDP (may break LG apps and updates)
 0.0.0.0 es.nextlgsdp.com
+0.0.0.0 ES.nextlgsdp.com
 0.0.0.0 es.rdx2.nextlgsdp.com
  
 # Netflix logging (also queried directly to 8.8.8.8, bypassing local DNS)
@@ -26,6 +33,21 @@
  
 # Youbora / NPAW video analytics
 0.0.0.0 infinity-c38.youboranqs01.com
+0.0.0.0 infinity-c32.youboranqs01.com
+0.0.0.0 infinity-c33.youboranqs01.com
+0.0.0.0 infinity-c39.youboranqs01.com
+0.0.0.0 c15.youboranqs01.com
+0.0.0.0 lma.npaw.com
+ 
+# Google ads
+0.0.0.0 securepubads.g.doubleclick.net
+0.0.0.0 pubads.g.doubleclick.net
+0.0.0.0 pagead2.googlesyndication.com
+ 
+# Tracking and audience measurement
+0.0.0.0 www.googletagmanager.com
+0.0.0.0 b.scorecardresearch.com
+0.0.0.0 datahub.enhanced.tools
  
 # Atresmedia HbbTV and ad insertion
 0.0.0.0 hbbtv.atresmedia.com
@@ -42,8 +64,9 @@
 0.0.0.0 cdnk.konograma.com
 0.0.0.0 cdntrans.konograma.com
  
-# Didomi consent management (privacy-center.org)
+# Consent management platforms (Didomi, OneTrust)
 0.0.0.0 sdk.privacy-center.org
+0.0.0.0 mobile-data.onetrust.io
  
 # Stingray music service
 0.0.0.0 lotus.stingray.com
