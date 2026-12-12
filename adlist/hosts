@@ -78,3 +78,31 @@
 0.0.0.0 fonts.googleapis.com
 0.0.0.0 fonts.gstatic.com
 0.0.0.0 ajax.googleapis.com
+
+# Public DoH resolvers (prevents devices from bypassing the router DNS)
+# security.cloudflare-dns.com is NOT listed: the router uses it as its own
+# DoH server. Keep its static entries so the adlist can never shadow it.
+0.0.0.0 cloudflare-dns.com
+0.0.0.0 one.one.one.one
+0.0.0.0 1dot1dot1dot1.cloudflare-dns.com
+0.0.0.0 mozilla.cloudflare-dns.com
+0.0.0.0 chrome.cloudflare-dns.com
+0.0.0.0 family.cloudflare-dns.com
+0.0.0.0 dns.google
+0.0.0.0 dns.google.com
+0.0.0.0 8888.google
+0.0.0.0 dns.quad9.net
+0.0.0.0 dns9.quad9.net
+0.0.0.0 dns10.quad9.net
+0.0.0.0 dns11.quad9.net
+0.0.0.0 doh.opendns.com
+0.0.0.0 doh.familyshield.opendns.com
+0.0.0.0 dns.adguard-dns.com
+0.0.0.0 dns.adguard.com
+0.0.0.0 family.adguard-dns.com
+0.0.0.0 unfiltered.adguard-dns.com
+0.0.0.0 dns.nextdns.io
+0.0.0.0 doh.cleanbrowsing.org
+0.0.0.0 dns.mullvad.net
+0.0.0.0 doh.dns.sb
+0.0.0.0 freedns.controld.com
