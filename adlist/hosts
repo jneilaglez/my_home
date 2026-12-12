@@ -51,6 +51,23 @@
 0.0.0.0 b.scorecardresearch.com
 0.0.0.0 datahub.enhanced.tools
  
+# Amazon device telemetry (Prime Video app)
+0.0.0.0 unagi-eu.amazon.com
+0.0.0.0 09c0831a196e96827e70fdbd099ac5a27e29383e7bf848180f7e3414027c569.us-east-1.prod.service.minerva.devices.a2z.com
+ 
+# RTVE HbbTV (red button / sign language pop-ups)
+0.0.0.0 hbbtv.rtve.es
+# RTVE web assets loaded by the HbbTV app. Uncomment to block them too,
+# but rtve.es and RTVE Play will break on every device on the LAN.
+#0.0.0.0 www.rtve.es
+#0.0.0.0 css.rtve.es
+#0.0.0.0 css2.rtve.es
+#0.0.0.0 img.rtve.es
+#0.0.0.0 img2.rtve.es
+#0.0.0.0 js.rtve.es
+#0.0.0.0 js2.rtve.es
+#0.0.0.0 img.irtve.es
+ 
 # Atresmedia HbbTV and ad insertion
 0.0.0.0 hbbtv.atresmedia.com
 0.0.0.0 statics.atresmedia.com
@@ -59,6 +76,18 @@
 # LovesTV HbbTV
 0.0.0.0 hbbtv.lovestv.es
 0.0.0.0 hbbtvab.lovestv.es
+ 
+# Mediaset / LovesTV HbbTV
+0.0.0.0 hbbtvloves.mediaset.es
+0.0.0.0 prelauncher.hbbtv.mediaset.es
+0.0.0.0 vesta.mediaset.es
+ 
+# Enhanced.live HbbTV ad platform
+0.0.0.0 es.container.enhanced.live
+0.0.0.0 es.ws.enhanced.live
+ 
+# Real Madrid TV HbbTV
+0.0.0.0 hbbtv.realmadrid.com
  
 # Konograma audience measurement (HbbTV)
 0.0.0.0 marker.konograma.com
@@ -80,7 +109,7 @@
 0.0.0.0 fonts.googleapis.com
 0.0.0.0 fonts.gstatic.com
 0.0.0.0 ajax.googleapis.com
-
+ 
 # Public DoH resolvers (prevents devices from bypassing the router DNS)
 # security.cloudflare-dns.com is NOT listed: the router uses it as its own
 # DoH server. Keep its static entries so the adlist can never shadow it.
@@ -108,3 +137,4 @@
 0.0.0.0 dns.mullvad.net
 0.0.0.0 doh.dns.sb
 0.0.0.0 freedns.controld.com
+ 
